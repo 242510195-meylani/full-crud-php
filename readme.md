@@ -7,7 +7,7 @@ Teknologi :
 User Login
 1. Akun Admin
 - username : admin
-- password : 123456
+- password : 123
 
 2. Akun Operator Barang
 - username : opmbarang
